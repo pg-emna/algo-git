@@ -1,0 +1,26 @@
+ALGORITHM algorithm_name
+VAR
+    set_declarations
+BEGIN
+    READ(ch)
+    i=0
+    mots=0
+    voyelle=0
+    len=0
+    WHILE (ch[i]!= .) DO
+        len=len+1
+        IF (ch[i]=' ') THEN
+            mots=mots+1
+        END_IF
+        IF (ch[i]='a' or ch[i]='e' or ch[i]='u' or ch[i]='i'
+             or ch[i]='o' ) THEN
+                voyelle=voyelle+1
+        END_IF
+        i=i+1
+    END_WHILE
+    WRITE("number of caractere",len)
+    WRITE("number of mots",mots)
+    WRITE("number of voyelles",voyelle)
+
+    
+END
